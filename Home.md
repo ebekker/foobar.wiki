@@ -1,5 +1,7 @@
 # Ravings & Rants of a Mad Scientist
 
+![Mad Scientist](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Mad_scientist.svg/240px-Mad_scientist.svg.png)
+
 ## Mad Science
 
 I am a software engineer.  I practice software engineering.  Some say the term is oxymoronic.  I think they're right.
